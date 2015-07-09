@@ -26,13 +26,17 @@ GNU sed version 4.2.1
 
 RUNTIMES:
 Java 1.8.0_45-b14
+PHP 5.4.42 
 Python 2.6.6
 
 SERVICES:
+Apache/2.2.15 (Unix)
 MySQL 5.6.25
 Nginx 1.8.0
+Redis 2.4.10
 rsyslogd 5.8.10, compiled with: FEATURE_REGEXP, GSSAPI Kerberos 5 support, 32bit Atomic operations supported, 64bit Atomic operations supported
 
 PACKAGE MANAGERS:
+Composer 1.0-dev 2015-06-26 13:40:26
 YUM 3.2.29
 ```
