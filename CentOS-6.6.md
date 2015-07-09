@@ -1,4 +1,4 @@
-Here is some sample output from an CentOS 6.6 machine running in Google Cloud.
+Here is some sample output from an CentOS 6.6 machine.
 
 ```
 OPERATING SYSTEM:
