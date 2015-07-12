@@ -56,6 +56,7 @@ Docker Machine 0.4.0-dev (HEAD)
 Docker Swarm 0.2.0 (HEAD)
 OpenSSL 1.0.2d 9 Jul 2015
 sed (GNU sed) 4.2.2
+Vagrant 1.7.3
 
 SERVICES:
 Docker 1.7.0
